@@ -1,1 +1,1 @@
-http://my.oschina.net/u/1048116/blog/668252
+http://my.oschina.net/u/1048116/admin/edit-blog?blog=668252
